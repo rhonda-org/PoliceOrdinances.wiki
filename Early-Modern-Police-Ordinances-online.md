@@ -1,5 +1,3 @@
-# Early Modern Police Ordinances online
-
 Police ordinances are ...
 
 We want to:
