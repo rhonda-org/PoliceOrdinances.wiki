@@ -1,3 +1,5 @@
+# Editing Early Modern Police Ordinances online
+
 Police ordinances are ...
 
 *(There is a german [wikipedia entry](https://de.wikipedia.org/wiki/Polizeiordnung) and a provisional english [translation](https://de.zxc.wiki/wiki/Polizeiordnung), but it would be nice to have a short introductory text explaining what police ordinances are and what is interesting about them...)*
