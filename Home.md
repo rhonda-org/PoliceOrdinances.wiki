@@ -12,15 +12,16 @@ As a community/project we want to use this github site in order to:
   - either by establishing a hub that stores (transformed) copies of data coming from multiple databases
   - or by establishing a federated search interface that sends out requests to distributed databases in the background
 
-## Current tasks
+## Current task: Solicitation of User Stories
 
-Currently, we're collection user stories and invite everyone working in the field of ordinances to share your thoughts about what information you want a database to accomodate or about the questions you want it to be able to answer via this [google form](https://forms.gle/jkVemCbuzhLFHp1o7).
+Currently, we are gathering concrete, "actionable" knowledge about all the different research projects and data collections. For doing so, we have prepared a very simple google forms questionnaire and even for non-technical researchers, it should be really easy to enter some information there. So,
 
-## Modes of operation
+### _**We invite everyone working in the field of ordinances**_
 
-We proceed in various ways and it is up to everyone to decide for themselves in which role and to which extent they want to participate: We try to have group calls every two months in order to keep each other updated on progress and news. A smaller steering group convenes more often if it is necessary.
+... to contribute some "user stories": fill in some very short (ideally one or two sentences) descriptions in plain, non-technical language of (a) what information *your* data (prospectively) contains and (b) what questions *you* would like to put to the resulting database. This will help us develop a data model that is tailored to the requirements of the user community rather than to what any developer thinks may be the "essence" and "qualities" of police ordinances. [**Here is a simple form**](https://forms.gle/aBz6wUghaXLyfyZL8) in which you can do so. (You can find some example user stories of either type in the questionnaire.)
 
-We approach some of the tasks with a so-called "agile" method: In certain phases we hold one-week "sprint" events in which some (technical) contributors collaboratively develop solutions and other (non-technical) contributors give feedback.
+The stories you enter will be automatically collected and transferred to our project's [list of issues](https://github.com/CARomein/PoliceOrdinances/labels/user%20story).
+
 
 ## Who we are
 
@@ -28,6 +29,12 @@ We approach some of the tasks with a so-called "agile" method: In certain phases
 - Andreas Wagner ([MPILHLT](https://www.lhlt.mpg.de/wagner/en))
 - Saskia Limbach ([University of Milan](https://expertise.unimi.it/get/person/saskia-limbach))
 - *your name here*...
+
+## Modes of operation
+
+We proceed in various ways and it is up to everyone to decide for themselves in which role and to which extent they want to participate: We try to have group calls every two months in order to keep each other updated on progress and news. A smaller steering group convenes more often if it is necessary.
+
+We approach some of the tasks with a so-called "agile" method: In certain phases we hold one-week "sprint" events in which some (technical) contributors collaboratively develop solutions and other (non-technical) contributors give feedback.
 
 ## Contact/Join us
 
