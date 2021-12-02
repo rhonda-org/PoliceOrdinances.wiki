@@ -1,8 +1,6 @@
 # Editing Early Modern Police Ordinances online
 
-Police ordinances are ...
-
-*(There is a german [wikipedia entry](https://de.wikipedia.org/wiki/Polizeiordnung) and a provisional english [translation](https://de.zxc.wiki/wiki/Polizeiordnung), but it would be nice to have a short introductory text explaining what police ordinances are and what is interesting about them...)*
+In his 2014 volume on Swedish Royal Police Ordinances, Toomas Kotkas describes: "In Germany the term _Policeordnungen_ came to denote imperial and territorial police code which included a vast body of provisions concerning the maintenance of good police." (p.2). _Good police_ was basically a synonym for _good order_, meaning that it was a broad term to denote anything that had to do with shaping society towards what was deemed 'good'. It could include societal order (incl. social, economic, moral and religious spheres) - (Kotkas 2014: 1). These texts can be found throughout the European mainland and cover a wide range of topics. These topics are an indication of what was perceived as problematic and harmful behaviour, activities or situations. These texts were published from the later Middle Ages until approximately the 1800s. Since these texts were not limited to a single country, but could easily be copied from one area to an other area (at least that is one of our hypotheses) it would be interesting to be able to exchange data and make it interoperable. 
 
 As a community/project we want to use this github site in order to:
 - establish a general data model for early modern ordinances
@@ -12,12 +10,13 @@ As a community/project we want to use this github site in order to:
   - either by establishing a hub that stores (transformed) copies of data coming from multiple databases
   - or by establishing a federated search interface that sends out requests to distributed databases in the background
 
-## Current task: Solicitation of User Stories
+## Linked Pasts #7 Ghent
+The Linked Pasts conference #7 Ghent is being held online due to the pandemic. We have a session called: Research in Historical Ordinances and Normative DAta" (RHONDA). It provides in a practical hands-on meeting where we learn about taxonomies, coding a SKOS (simple knowledge organisation system) and more... do join us. You can register by sending an email to Annemieke.Romein@Huygens.knaw.nl and you will receive the log-in data for the zoom meetings (scheduled on Tuesday 14th, Wednesday 15th, Tuesday 21st) a few days in advance. Do not forget to register for the Linked Pasts conference itself through: https://www.ghentcdh.ugent.be/linked-pasts-vii-symposium. 
 
+## Ongoing task: Solicitation of User Stories
 Currently, we are gathering concrete, "actionable" knowledge about all the different research projects and data collections. For doing so, we have prepared a very simple google forms questionnaire and even for non-technical researchers, it should be really easy to enter some information there. So,
 
 ### _**We invite everyone working in the field of ordinances**_
-
 ... to contribute some "user stories": fill in some very short (ideally one or two sentences) descriptions in plain, non-technical language of (a) what information *your* data (prospectively) contains and (b) what questions *you* would like to put to the resulting database. This will help us develop a data model that is tailored to the requirements of the user community rather than to what any developer thinks may be the "essence" and "qualities" of police ordinances. [**Here is a simple form**](https://forms.gle/aBz6wUghaXLyfyZL8) in which you can do so. (You can find some example user stories of either type in the questionnaire.)
 
 The stories you enter will be automatically collected and transferred to our project's [list of issues](https://github.com/CARomein/PoliceOrdinances/labels/user%20story).
