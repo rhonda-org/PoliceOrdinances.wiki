@@ -26,7 +26,7 @@ The stories you enter will be automatically collected and transferred to our pro
 
 - Annemieke Romein ([KNAW Huygens ING](https://www.huygens.knaw.nl/medewerkers/annemieke-romein/))
 - Andreas Wagner ([MPILHLT](https://www.lhlt.mpg.de/wagner/en))
-- Saskia Limbach ([University of Milan](https://expertise.unimi.it/get/person/saskia-limbach))
+- Saskia Limbach ([University of Göttingen](https://www.uni-goettingen.de/en/dr.+saskia+limbach/63484.html))
 - *your name here*...
 
 ## Modes of operation
