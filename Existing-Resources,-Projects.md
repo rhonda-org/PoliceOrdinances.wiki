@@ -10,7 +10,7 @@ If you would like to see something added here, please send a message to wagner@l
 
 ### Ordinances
 
-- mpilhlt police ordinances online: <https://policey.rg.mpg.de/web/> ([project description](https://www.lhlt.mpg.de/research-project/repertory-of-policeyordnungen))
+- mpilhlt police ordinances online: <https://policey.lhlt.mpg.de/web/> ([project description](https://www.lhlt.mpg.de/research-project/repertory-of-policeyordnungen))
 
 ### Other relevant material
 
