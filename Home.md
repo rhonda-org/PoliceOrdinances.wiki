@@ -10,9 +10,6 @@ As a community/project we want to use this github site in order to:
   - either by establishing a hub that stores (transformed) copies of data coming from multiple databases
   - or by establishing a federated search interface that sends out requests to distributed databases in the background
 
-## Linked Pasts #7 Ghent
-The Linked Pasts conference #7 Ghent is being held online due to the pandemic. We have a session called: Research in Historical Ordinances and Normative DAta" (RHONDA). It provides in a practical hands-on meeting where we learn about taxonomies, coding a SKOS (simple knowledge organisation system) and more... do join us. You can register by sending an email to Annemieke.Romein@Huygens.knaw.nl and you will receive the log-in data for the zoom meetings (scheduled on Tuesday 14th, Wednesday 15th, Tuesday 21st) a few days in advance. Do not forget to register for the Linked Pasts conference itself through: https://www.ghentcdh.ugent.be/linked-pasts-vii-symposium. 
-
 ## Ongoing task: Solicitation of User Stories
 Currently, we are gathering concrete, "actionable" knowledge about all the different research projects and data collections. For doing so, we have prepared a very simple google forms questionnaire and even for non-technical researchers, it should be really easy to enter some information there. So,
 
