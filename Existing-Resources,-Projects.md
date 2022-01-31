@@ -19,3 +19,10 @@ If you would like to see something added here, please send a message to wagner@l
 ## Projects
 
 - [Comparing Early Modern Colonial Laws: England, the Netherlands, Portugal, and Spain (CoCoLaw)](https://researchportal.helsinki.fi/en/projects/comparing-early-modern-colonial-laws-england-the-netherlands-port) (H. Pihlajamäki, Helsinki)
+
+## Communities
+
+Other relevant communities that our ordinances activities are regularly drawing inspiration from or contributing to:
+- [Data4History](http://dataforhistory.org/)
+- [LinkedPasts](https://linkedpasts.hcommons.org/)
+
