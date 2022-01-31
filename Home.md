@@ -2,7 +2,9 @@
 
 In his 2014 volume on Swedish Royal Police Ordinances, Toomas Kotkas describes: "In Germany the term _Policeordnungen_ came to denote imperial and territorial police code which included a vast body of provisions concerning the maintenance of good police." (p.2). _Good police_ was basically a synonym for _good order_, meaning that it was a broad term to denote anything that had to do with shaping society towards what was deemed 'good'. It could include societal order (incl. social, economic, moral and religious spheres) - (Kotkas 2014: 1). These texts can be found throughout the European mainland and cover a wide range of topics. These topics are an indication of what was perceived as problematic and harmful behaviour, activities or situations. These texts were published from the later Middle Ages until approximately the 1800s. Since these texts were not limited to a single country, but could easily be copied from one area to an other area (at least that is one of our hypotheses) it would be interesting to be able to exchange data and make it interoperable. 
 
-As a community/project we want to use this github site in order to:
+## Goals
+
+As a community/project we want to:
 - establish a general data model for early modern ordinances
 - specify recommended authority data sources
 - map data from multiple projects to the common data model
@@ -10,7 +12,13 @@ As a community/project we want to use this github site in order to:
   - either by establishing a hub that stores (transformed) copies of data coming from multiple databases
   - or by establishing a federated search interface that sends out requests to distributed databases in the background
 
-## Ongoing task: Solicitation of User Stories
+## Modes of operation
+
+We proceed in various ways and it is up to everyone to decide for themselves in which role and to which extent they want to participate: We try to have group calls every two months in order to keep each other updated on progress and news. A smaller steering group convenes more often if it is necessary.
+
+We approach some of the tasks with a so-called "agile" method: In certain phases we hold one-week "sprint" events in which some (technical) contributors collaboratively develop solutions and other (non-technical) contributors give feedback.
+
+## Current task: Solicitation of User Stories
 Currently, we are gathering concrete, "actionable" knowledge about all the different research projects and data collections. For doing so, we have prepared a very simple google forms questionnaire and even for non-technical researchers, it should be really easy to enter some information there. So,
 
 ### _**We invite everyone working in the field of ordinances**_
@@ -18,19 +26,18 @@ Currently, we are gathering concrete, "actionable" knowledge about all the diffe
 
 The stories you enter will be automatically collected and transferred to our project's [list of issues](https://github.com/CARomein/PoliceOrdinances/labels/user%20story).
 
-
 ## Who we are
 
 - Annemieke Romein ([KNAW Huygens ING](https://www.huygens.knaw.nl/medewerkers/annemieke-romein/))
 - Andreas Wagner ([MPILHLT](https://www.lhlt.mpg.de/wagner/en))
 - Saskia Limbach ([University of Göttingen](https://www.uni-goettingen.de/en/dr.+saskia+limbach/63484.html))
-- *your name here*...
-
-## Modes of operation
-
-We proceed in various ways and it is up to everyone to decide for themselves in which role and to which extent they want to participate: We try to have group calls every two months in order to keep each other updated on progress and news. A smaller steering group convenes more often if it is necessary.
-
-We approach some of the tasks with a so-called "agile" method: In certain phases we hold one-week "sprint" events in which some (technical) contributors collaboratively develop solutions and other (non-technical) contributors give feedback.
+- Karl Härter (MPILHLT)
+- Nicolas Simon (UCLouvain)
+- Pascale Sutter (SSRQ)
+- Heikki Pihlajamäki (Helsinki)
+- Marco Cicchini (Genève)
+- Fernanda Olival (Evora)
+- *add your name here*
 
 ## Contact/Join us
 
@@ -41,5 +48,6 @@ Otherwise, you can also send a message anytime to wagner@lhlt.mpg.de (Andreas) o
 ## Eventually, see these other pages
 
 - [[Existing Resources and Similar Projects|Existing-Resources,-Projects]]
+- [[Events]]
 - [[Literature]]
 - [[Glossary]]
