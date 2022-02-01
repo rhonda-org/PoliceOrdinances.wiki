@@ -1,5 +1,3 @@
-# Events
-
 Here we list some past and upcoming events relevant to research and data modelling in the police ordinances domain.
 
 ## Coming up
