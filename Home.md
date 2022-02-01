@@ -24,7 +24,7 @@ Currently, we are gathering concrete, "actionable" knowledge about all the diffe
 ### _**We invite everyone working in the field of ordinances**_
 ... to contribute some "user stories": fill in some very short (ideally one or two sentences) descriptions in plain, non-technical language of (a) what information *your* data (prospectively) contains and (b) what questions *you* would like to put to the resulting database. This will help us develop a data model that is tailored to the requirements of the user community rather than to what any developer thinks may be the "essence" and "qualities" of police ordinances. [**Here is a simple form**](https://forms.gle/aBz6wUghaXLyfyZL8) in which you can do so. (You can find some example user stories of either type in the questionnaire.)
 
-The stories you enter will be automatically collected and transferred to our project's [list of issues](https://github.com/CARomein/PoliceOrdinances/labels/user%20story).
+The stories you enter will be automatically collected and transferred to our project's [list of issues](https://github.com/rhonda-org/PoliceOrdinances/labels/user%20story).
 
 ## Who we are
 
