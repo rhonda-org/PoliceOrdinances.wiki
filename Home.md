@@ -1,5 +1,3 @@
-# Editing Early Modern Police Ordinances Online
-
 In his 2014 volume on Swedish Royal Police Ordinances, Toomas Kotkas describes: "In Germany the term _Policeordnungen_ came to denote imperial and territorial police code which included a vast body of provisions concerning the maintenance of good police." (p.2). _Good police_ was basically a synonym for _good order_, meaning that it was a broad term to denote anything that had to do with shaping society towards what was deemed 'good'. It could include societal order (incl. social, economic, moral and religious spheres) - (Kotkas 2014: 1). These texts can be found throughout the European mainland and cover a wide range of topics. These topics are an indication of what was perceived as problematic and harmful behaviour, activities or situations. These texts were published from the later Middle Ages until approximately the 1800s. Since these texts were not limited to a single country, but could easily be copied from one area to an other area (at least that is one of our hypotheses) it would be interesting to be able to exchange data and make it interoperable. 
 
 ## Goals
