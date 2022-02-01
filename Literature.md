@@ -1,10 +1,3 @@
 # Literature
 
-This serves to provisionally collect references about police ordinances and data modelling. Hopefully, at some point, it can be refined into something like a zotero library...
-
-If you would like to see something added here, please send a message to wagner@lhlt.mpg.de (Andreas) or Annemieke.Romein@Huygens.knaw.nl (Annemieke).
-
-## Police Ordinances
-
-## Data Modelling
-
+We collect references about police ordinances and data modelling in a [zotero group library](https://www.zotero.org/groups/4581463/rhonda). This library is viewable by the general public, but only (zotero) group members can add/chang items. If you want to join the (zotero) group, please request access via zotero's group webpage or send an e-mail to wagner@lhlt.mpg.de mentioning your zotero username.
