@@ -4,7 +4,7 @@ Also, projects that are similar and could be interesting to connect to. This can
 
 If you would like to see something added here, please send a message to wagner@lhlt.mpg.de (Andreas) or Annemieke.Romein@Huygens.knaw.nl (Annemieke).
 
-## Existing Databases and other Resources
+## Databases and other Resources
 
 ### Ordinances
 
