@@ -1,5 +1,3 @@
-# Existing Resources and Databases, other Projects
-
 We aim to collect existing resources (digital or not) that would - ideally - be accomodated by our data model and queried alongside one another.
 
 Also, projects that are similar and could be interesting to connect to. This can be both projects who have joined us as a community and projects who did not but who we are interested in.
@@ -14,7 +12,7 @@ If you would like to see something added here, please send a message to wagner@l
 
 ### Other relevant material
 
-- taxonomy of regulatory substance matters: <http://w3id.org/rg-mpg-de/polmat/scheme.de.html> ([github repository](https://github.com/rg-mpg-de/vocabs-polmat))
+- taxonomy of regulatory substance matters: <http://w3id.org/rhonda/polmat/scheme> ([github repository](https://github.com/rhonda/vocabs-polmat))
 
 ## Projects
 
